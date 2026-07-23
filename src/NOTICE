@@ -1,0 +1,25 @@
+Topit (macOS 15 / Apple Silicon adaptation)
+==========================================
+
+This distribution includes software originally developed by lihaoyun6:
+
+  https://github.com/lihaoyun6/Topit
+
+Licensed under the GNU Affero General Public License v3.0.
+See the LICENSE file for the full license text.
+
+Modifications in this repository (non-exhaustive):
+  - macOS 15 deployment target and Apple Silicon (arm64) CLI packaging
+  - ScreenCaptureKit permission handling that avoids prompt loops when denied
+  - Vendored KeyboardShortcuts for Command Line Tools builds
+  - Sparkle auto-update stub for offline CLI builds
+  - Toolchain module-map shim for broken multi-CLT environments
+  - Asset packaging without actool / full Xcode
+
+Third-party components
+----------------------
+
+KeyboardShortcuts (MIT)
+  Copyright (c) Sindre Sorhus
+  https://github.com/sindresorhus/KeyboardShortcuts
+  See vendor/KeyboardShortcuts/license

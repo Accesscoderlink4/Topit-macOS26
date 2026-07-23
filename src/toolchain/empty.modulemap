@@ -1,0 +1,4 @@
+// Intentionally empty.
+// Some upgraded Command Line Tools installations contain module.modulemap and
+// bridging.modulemap defining SwiftBridging. build.sh uses this file only in a
+// project-local resource shim, leaving the system toolchain untouched.

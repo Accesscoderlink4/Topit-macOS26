@@ -1,0 +1,43 @@
+# Xcode
+xcuserdata/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+timeline.xctimeline
+playground.xcworkspace
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# CocoaPods / Carthage
+Pods/
+Carthage/Build/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/**/*.png
+fastlane/test_output
+
+# Local build outputs (keep build/manual_assets for CLI packaging)
+build/Topit.app/
+build/derived/
+build/AppIcon.iconset/
+build/toolchain-shim/
+build/*.o
+build/*.swiftmodule
+build/*.swiftdoc
+
+# Agent / editor junk
+.codex/
+.DS_Store
+._*
+**/._*
+*.swp
+*~
+
+# Release zips produced outside git
+*.zip
+!img/**
